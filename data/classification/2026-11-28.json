@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-28",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbaTP8r",
+      "title": "南岸二期自由波地足球場進行維修暫停開放",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbaTP8r"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KcyOvcv",
+      "title": "“第二十屆粵澳杯足球賽”澳門隊奪冠",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KcyOvcv"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kb3BLAV",
+      "title": "澳大二千九研究生畢業　校長宋永華提三點期望",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kb3BLAV"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kb2nnYk",
+      "title": "澳大向梅宏頒授榮譽博士學位",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kb2nnYk"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbCLaxk",
+      "title": "琴澳足球賽周日舉行",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbCLaxk"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbmatJl",
+      "title": "澳大榮譽博士梅宏在大學城第一期校區開講",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbmatJl"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbVTOkY",
+      "title": "11月30日起新增23間學校及托兒所門口設為禁煙地點 累計共60間學校及托兒所門口納入禁煙範圍 保護未成年人健康",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbVTOkY"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbKT46G",
+      "title": "衛生局接獲1宗流感樣疾病群集性感染報告",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbKT46G"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbvofHQ",
+      "title": "2026年橫琴粵澳深度合作區人工智能大賽暨第八屆粵港澳青少年機器人大賽開幕",
+      "category": "科技創新",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbvofHQ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbI79We",
+      "title": "市政署跟進一宗懷疑集體胃腸炎不適事件",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbI79We"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KbwIPIk",
+      "title": "第九屆“世界華文旅遊文學國際學術研討會”總結會議及閉幕禮在澳圓滿結束",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KbwIPIk"
+    }
+  ],
+  "generated_at": "2026-11-29T07:10:21.602318",
+  "model": "deepseek/deepseek-flash"
+}
