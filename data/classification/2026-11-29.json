@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KcQA6ur",
+      "title": "勞工局完成四場修改《勞動關係法》講解會   助社會各界加深了解產假及年假新規定",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KcQA6ur"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KcsePTy",
+      "title": "身份證明局與外交公署合辦“第二屆青年領保宣傳大使培訓計劃”啟動禮",
+      "category": "國家安全",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KcsePTy"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kc2yY28",
+      "title": "兩家保險公司涉資料安全事故　金管局籲市民慎防詐騙",
+      "category": "金融財政",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kc2yY28"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kc5XBaZ",
+      "title": "“第一屆澳門醫療界運動會”舉行開幕式 逾500名本澳醫療人員參賽",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kc5XBaZ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kc4a1Ja",
+      "title": "輕軌「暖冬樂悠遊」揭幕 多元節目共建關愛共融 逾250幅填色及繪畫作品亮相輕軌站",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kc4a1Ja"
+    }
+  ],
+  "generated_at": "2026-11-30T07:10:13.365735",
+  "model": "deepseek/deepseek-flash"
+}
