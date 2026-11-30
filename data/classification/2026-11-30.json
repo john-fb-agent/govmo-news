@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-30",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdVSlmL",
+      "title": "全國英語演講大賽澳門分區賽頒獎典禮於澳門理工大學圓滿舉行",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdVSlmL"
+    },
+    {
+      "guid": "",
+      "title": "《私營醫療機構業務法》於12月1日起生效 助力本澳大健康產業及旅遊醫療發展",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KcG4ZXj"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KaNpgbp",
+      "title": "【圖文包】2027年運輸工務範疇施政方針",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KaNpgbp"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd5Bcjp",
+      "title": "特區政府訂定共同管道的2027年管理及維護費價格",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd5Bcjp"
+    },
+    {
+      "guid": "",
+      "title": "「李加祿街公共停車場」增逾50泊車位 增泊車資源便利市民出行",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdzlIUw"
+    },
+    {
+      "guid": "",
+      "title": "文化體育局組團出席“2026年粵港澳文化遺產交流活動” 共同發佈“粵港澳大灣區海上絲綢之路文物主題遊徑”",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdJnSkb"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdHciCV",
+      "title": "“促進就業協調工作組”舉行會議　持續優化居民就業支援措施",
+      "category": "人才發展",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdHciCV"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdz5PAM",
+      "title": "全球文明研究國際學術論壇2026在港召開 在傳承創新中探尋文明發展之路",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdz5PAM"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdr8Y9F",
+      "title": "澳門赴摩洛哥參加聯合國教科文組織創意城市網絡年會 促進交流並提升國際知名度",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdr8Y9F"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd97tkY",
+      "title": "回顧近代社會風貌與大炮台四百年變遷 本年度壓軸兩場“記憶沙龍”公眾講座 12月1日起開放報名",
+      "category": "其他",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd97tkY"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdly5MY",
+      "title": "配合過街天線整治工作　大三巴街一帶12月1日及2日實施臨時交管",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdly5MY"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdfTO6a",
+      "title": "澳門戶外表演區活動招募文創及餐飲攤位",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdfTO6a"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdYMIuw",
+      "title": "市政署義工隊17週年社區關懷行動 為長者送上關愛與歡樂",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdYMIuw"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdvZFpk",
+      "title": "“有禮生活約章”書法比賽頒獎禮順利舉行 傳承中華藝術推廣有禮生活",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdvZFpk"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd2c4oD",
+      "title": "市政署獲第33屆廣州園林博覽會最佳傳播金獎",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd2c4oD"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdssX9N",
+      "title": "無合理理由拒絕進行DNA檢測 出生登記的父親身份記載被註銷",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdssX9N"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdFC8uz",
+      "title": "澳門樂團呈獻《音樂與運動的對話》音樂會 乒乓球世界冠軍跨界登台以“球”會“樂”",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdFC8uz"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdE8WVK",
+      "title": "南粵中藥廠聯合消防演習",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdE8WVK"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdGT2u8",
+      "title": "2026年10月電子支付交易額統計- 飲食業及零售業",
+      "category": "經濟產業",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdGT2u8"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd7Nqbi",
+      "title": "身份證明局舉行火警演習 期間服務維持正常",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd7Nqbi"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdXKTl2",
+      "title": "北京大學習近平新時代中國特色社會主義思想研究院院長王浦劬到訪澳門理工大學深化合作",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdXKTl2"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdlxfmx",
+      "title": "社會工作局舉辦 “托兒所主管交流會議2026”",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdlxfmx"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdct665",
+      "title": "政府長者公寓使用費折扣優惠2027年起調整至七五折",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdct665"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdGeY2C",
+      "title": "勞工局與工聯12月上旬舉辦兩場行業專場配對會  提供逾330個職缺",
+      "category": "人才發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdGeY2C"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdlkBKz",
+      "title": "澳琴簽署合作備忘錄 助力企業及青年拓展發展空間",
+      "category": "經濟產業",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdlkBKz"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdyNDZB",
+      "title": "蓮峰體育中心游泳池暫停開放",
+      "category": "社會服務",
+      "importance": 1,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdyNDZB"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdDsSGx",
+      "title": "協和澳門醫學中心參與大灣區服貿大會 展示“醫療＋旅遊”大健康發展新面向",
+      "category": "經濟產業",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdDsSGx"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdF7vn2",
+      "title": "文化遺產委員會舉行平常全體會議",
+      "category": "政府管治",
+      "importance": 1,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdF7vn2"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdqDOKv",
+      "title": "澳門特區保安範疇代表團出席“第94屆國際刑警組織全體大會”",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdqDOKv"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdmnwfN",
+      "title": "衛生局舉辦“世界愛滋病日”活動 居民反應踴躍  多渠道推廣“三早”防控措施",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdmnwfN"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdlbaYm",
+      "title": "衛生局接獲4宗流感樣疾病群集性感染報告",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdlbaYm"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdRSYWR",
+      "title": "澳大與何鴻燊博士醫療拓展基金會合辦傑出學者論壇",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdRSYWR"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd0bBMN",
+      "title": "中科院院士席南華澳大談數學思想與應用",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kd0bBMN"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26KdXr630",
+      "title": "市政署關注波蘭一地區出現高致病性禽流感",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26KdXr630"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdi34Xm",
+      "title": "琴澳首辦跨境勞動權益保障實務交流活動　深化協作共促民生融合",
+      "category": "人才發展",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26Kdi34Xm"
+    }
+  ],
+  "generated_at": "2026-12-01T07:10:49.736341",
+  "model": "deepseek/deepseek-flash"
+}
