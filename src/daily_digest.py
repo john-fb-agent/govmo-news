@@ -19,6 +19,7 @@ from pathlib import Path
 
 BASE = Path(__file__).parent.parent
 CLASSIFICATION_DIR = BASE / "data" / "classification"
+BASE_URL = "https://john-fb-agent.github.io/govmo-news/"
 
 
 def run_summary():
@@ -76,7 +77,7 @@ def build_digest(date):
 
     lines.append("")
     lines.append(
-        "頁面：public/"
+        BASE_URL
         + date.strftime("%Y/%m/%Y-%m-%d.html")
     )
     return "\n".join(lines)
