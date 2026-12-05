@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEC6Nnd",
+      "title": "以時尚為橋 首屆澳門·橫琴時尚周盛大啟幕",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEC6Nnd"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEx4XVH",
+      "title": "澳門“一國兩制”成功實踐歐洲巡展第二站於布魯塞爾順利舉行",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEx4XVH"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEmim30",
+      "title": "以百年供水脈絡探尋城市記憶 記憶沙龍聯乘青年社團 細說澳門“飲水思源”歷程",
+      "category": "人才發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEmim30"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEOY9w9",
+      "title": "路氹城大馬路及周邊道路持續養護路面工程 12月7日起實施臨時交通措施",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEOY9w9"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LDXgh9f",
+      "title": "衛生局本月增設兩場臨時捐血車捐血服務  歡迎居民踴躍捐血",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LDXgh9f"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEjeEkp",
+      "title": "教青局聯同衛生局、文體局及社工局發布《志願者服務倡議》",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEjeEkp"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LE5hkRh",
+      "title": "【旅遊＋盛事】“2026澳門國際光影節”隆重開幕  共度跨年節慶",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LE5hkRh"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEHScq9",
+      "title": "2026“國家憲法日”法律推廣系列活動圓滿舉行",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEHScq9"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEnuijJ",
+      "title": "“澳門‧橫琴時尚周”開幕 聯袂跨境電商平台促澳琴時尚產業協同發展",
+      "category": "經濟產業",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEnuijJ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LEzzbL8",
+      "title": "2026銀河娛樂澳門國際馬拉松嘉年華增添賽事氣氛",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LEzzbL8"
+    }
+  ],
+  "generated_at": "2026-12-06T07:10:17.106857",
+  "model": "deepseek/deepseek-flash"
+}
