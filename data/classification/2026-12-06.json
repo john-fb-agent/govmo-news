@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LFeHaGz",
+      "title": "“一會展兩地”邁向品牌共建　AIE促澳琴會展聯動提質增效",
+      "category": "經濟產業",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LFeHaGz"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LFnLst0",
+      "title": "聯合國教科文組織世遺管理能力建設培訓班在澳舉行 國際專家學員匯澳共探文物保護新實踐",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LFnLst0"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LFpqjuc",
+      "title": "琴澳足球賽圓滿舉行",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LFpqjuc"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LFlXIej",
+      "title": "2026澳門國際格蘭披治小型賽車大賽決出多個獎項",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LFlXIej"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LFqTzHH",
+      "title": "2026銀河娛樂澳門國際馬拉松圓滿舉行",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LFqTzHH"
+    }
+  ],
+  "generated_at": "2026-12-07T07:10:11.633832",
+  "model": "deepseek/deepseek-flash"
+}
