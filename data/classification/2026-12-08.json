@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "news": [
+    {
+      "guid": "",
+      "title": "澳門旅遊大學與越南峴港大學附屬經濟大學在大學城簽署合作協議\r\n深化交流合作　拓展“一帶一路旅遊+”多元發展",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LGLJFW2"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LHtKiyn",
+      "title": "強化技能培訓與考證銜接　賦能產業人才發展",
+      "category": "人才發展",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LHtKiyn"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LHpM8lA",
+      "title": "特區政府重視技能人才培養 經濟財政司司長吳惠嫻實地了解職業培訓及人才培育工作",
+      "category": "人才發展",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LHpM8lA"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LHsxnO2",
+      "title": "衛生局接獲1宗流感樣疾病群集性感染報告",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LHsxnO2"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LGHKdI9",
+      "title": "廉政公署舉辦活動響應“國際反腐敗日”",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LGHKdI9"
+    }
+  ],
+  "generated_at": "2026-12-09T07:10:11.721058",
+  "model": "deepseek/deepseek-flash"
+}
