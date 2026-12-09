@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-09",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIWJc5k",
+      "title": "澳門理工大學校董會在大學城舉行全體會議",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIWJc5k"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LI7GZI6",
+      "title": "澳旅大與勞工局合辦巴黎費朗迪學院星級西點大師工作坊",
+      "category": "人才發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LI7GZI6"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LINQ1dI",
+      "title": "南灣湖A3及A4地段臨時開放空間及地庫停車場建造工程公開招標",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LINQ1dI"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIDe77i",
+      "title": "60及61路線巴士12日起延伸至新城A區　擴展跨區公交網絡",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIDe77i"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIWG5iI",
+      "title": "市政署跟進紅雨期間沙梨頭北街一宗樹木倒塌事件",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIWG5iI"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIU0FiA",
+      "title": "政府引入航拍結合人工智能助提高處理僭建效率",
+      "category": "科技創新",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIU0FiA"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIOtZYU",
+      "title": "融合綠色出行和減廢回收　環保自助回收區（媽閣站）將投入運作",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIOtZYU"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIrOif5",
+      "title": "【第36屆澳門保安部隊保安學員培訓課程】招考270名 (警務課程195名，消防課程75名)",
+      "category": "人才發展",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIrOif5"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIC6xSK",
+      "title": "文化體育局赴越南出席世界遺產城市國際會議促交流互鑒",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIC6xSK"
+    },
+    {
+      "guid": "",
+      "title": "文化體育局新增「一戶通」辦理公共圖書館讀者證服務",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIyyUmm"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LICfW2m",
+      "title": "市政署關注多個地區出現高致病性禽流感",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LICfW2m"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIpx6k2",
+      "title": "澳門美食節全面禁煙成效良好 衛生局呼籲大型戶外活動場所實施禁煙措施",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIpx6k2"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LI49Nt9",
+      "title": "“預防傷害，健康同行”首期工作坊圓滿舉行 聯動逾40機構社團賦能社區共建健康網絡",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LI49Nt9"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIpo6Cm",
+      "title": "假結婚案嫌犯質疑間接證言效力 上訴至中院敗訴",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIpo6Cm"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIxs2EF",
+      "title": "市政署預約、接待及輪候管理系統進行維護 服務將間歇中斷",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIxs2EF"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIwAOhV",
+      "title": "市政署茶文化館2027年推出“承古拓新  茶韻缽聲”系列活動",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIwAOhV"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LId0mDq",
+      "title": "配合路面維修 氹仔雞頸馬路及天文台斜路部分路段周五起實施臨時交管",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LId0mDq"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LI20q6D",
+      "title": "市政署修樹　約翰四世大馬路12月10實施有限度通車",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LI20q6D"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIzjGTR",
+      "title": "特區政府將舉辦“中共二十屆五中全會精神宣講會”",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIzjGTR"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LImt5tw",
+      "title": "立法會公共行政事務跟進委員會赴橫琴口岸調研便利通關",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LImt5tw"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIHj47a",
+      "title": "“歲華常新”展12月11日揭幕 故宮珍藏與濠江筆墨共譜花木四時雅韻",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIHj47a"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LI650ki",
+      "title": "澳門理工大學師生赴廣州參與粵港澳高校創意藝術聯盟學術會議",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LI650ki"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIa0rtC",
+      "title": "“樂動濠江”音樂嘉年華加推門票　明（10日）中午1時開放網上登記　下午3時設社區派發點供訪澳旅客領票",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIa0rtC"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIBWQL7",
+      "title": "澳大11項科研及孵化成果亮相全球智能博覽會",
+      "category": "科技創新",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIBWQL7"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIRTXgv",
+      "title": "愛爾蘭都柏林城市大學校長率團訪澳大",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIRTXgv"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIc36AQ",
+      "title": "衛生局接獲1例流感死亡病例及1宗流感樣疾病群集性感染報告",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIc36AQ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LI20F9p",
+      "title": "澳大辦45周年校慶諾獎系列講座　六位諾獎得主與師生對話前沿學術",
+      "category": "教育發展",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LI20F9p"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LIvZ2Bb",
+      "title": "12月11日及12日戶外表演區音樂會 周邊道路實施臨時交通措施",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LIvZ2Bb"
+    }
+  ],
+  "generated_at": "2026-12-10T07:10:41.417959",
+  "model": "deepseek/deepseek-flash"
+}
