@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-12",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LJmGX5g",
+      "title": "氹仔精神科門診藥房於12月14日（星期一）啟用",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LJmGX5g"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLgvvlp",
+      "title": "衛生局接獲1宗流感樣疾病群集性感染報告",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLgvvlp"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLoYFpI",
+      "title": "2026年粵澳合作聯席會議今舉行",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLoYFpI"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLvFD0T",
+      "title": "岑浩輝：廣珠（澳）高鐵助澳融入和服務國家發展大局",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLvFD0T"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LL2A7Dl",
+      "title": "市政署望廈山環境資訊中心多元設施及活動 寓教於樂推廣環衛知識",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LL2A7Dl"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLY52cT",
+      "title": "“亞馬喇前地人行網絡與周邊道路優化計劃建築概念設計競賽”明年1月起接受報名",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLY52cT"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLcdOqC",
+      "title": "“樂動濠江”澳門國際音樂文化嘉年華今續上演 尚餘少量門票演出前供現場登記領取",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLcdOqC"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLbRxcs",
+      "title": "“廟宇多點”雙廟開鑼　傳承非遺技藝凝聚社區情懷 下周末續設特色廟會及盆菜宴",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLbRxcs"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLfPO18",
+      "title": "澳門理工大學與暨南大學共建體育科學聯合實驗室專案正式啟動",
+      "category": "科技創新",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLfPO18"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLC0Mtt",
+      "title": "重塑近代社會百態與大炮台四百年守望  “記憶沙龍”本年度壓軸兩場公眾講座圓滿舉行",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLC0Mtt"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LL1WP98",
+      "title": "國家金牌運動員走進望德堂坊及參與歷史探遊記活動體驗澳門歷史文化　與亞運獲獎澳門運動員進行冠軍零距離交流",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LL1WP98"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LLYxMhr",
+      "title": "「以『棋』滙智—銀齡象棋推廣系列活動」圓滿閉幕",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LLYxMhr"
+    }
+  ],
+  "generated_at": "2026-12-13T07:10:20.203950",
+  "model": "deepseek/deepseek-flash"
+}
