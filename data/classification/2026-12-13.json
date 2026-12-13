@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "news": [
+    {
+      "guid": "",
+      "title": "12月14日起新增26間學校及托兒所門口設為禁煙地點 累計共86間學校及托兒所門口納入禁煙範圍 保護未成年人健康",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LKDi3PQ"
+    }
+  ],
+  "generated_at": "2026-12-14T07:10:10.078183",
+  "model": "deepseek/deepseek-flash"
+}
