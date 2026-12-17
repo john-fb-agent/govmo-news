@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-17",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LPHU7mZ",
+      "title": "衛生局呼籲家長關注子女隱匿吸食電子煙情況 攜手共建“無煙澳門”",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LPHU7mZ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQZmvyV",
+      "title": "“‘一帶一路’稅務學院．澳門”圓滿舉辦三個國際稅務線上培訓課程",
+      "category": "金融財政",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQZmvyV"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQaG4gq",
+      "title": "澳門東區-2教育用地B1地段上蓋工程 - 第二區公開招標",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQaG4gq"
+    },
+    {
+      "guid": "",
+      "title": "澳門理工大學人文及社會科學學院 舉辦“第四屆粵港澳大灣區公共治理論壇” 匯聚京粵港澳名校學者共探治理創新",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQJPHwh"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQL21Iq",
+      "title": "社工局與法務局快閃恭賀新人 跨部門協作倡導積極婚育觀",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQL21Iq"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQldKki",
+      "title": "慎防涉及手機近場通訊（NFC）功能的詐騙",
+      "category": "金融財政",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQldKki"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQE66XZ",
+      "title": "網絡設備維護 藥監局網絡服務暫停運作",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQE66XZ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQonZag",
+      "title": "打擊非法工作行動2026年11月份統計資料",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQonZag"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ5og64",
+      "title": "長跑賽路氹多處道路12月18日起實施臨時交通安排",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ5og64"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQD9LYC",
+      "title": "澳門特別行政區與哈薩克斯坦共和國互免簽證入境逗留期限將延長",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQD9LYC"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQDkGKk",
+      "title": "公共資產監督管理局局長廖志漢宣誓就職",
+      "category": "政府管治",
+      "importance": 1,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQDkGKk"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ2uf9i",
+      "title": "“澳門青年看祖國”陝西省參訪研習團順利完成  團員感悟深收穫豐",
+      "category": "人才發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ2uf9i"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQrzOvd",
+      "title": "衛生局接獲3宗流感樣疾病群集性感染報告",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQrzOvd"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQyE795",
+      "title": "二十七載精彩紛呈——“澳門記憶”推出回歸紀念網上圖片展",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQyE795"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQkIyL4",
+      "title": "鄰近馬場北大馬路灘塗整治區周邊行車及行人天橋建造工程公開開標",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQkIyL4"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQGrMbC",
+      "title": "勞工局第三期微信有獎遊戲圓滿結束  持續推廣勞動權益與守法意識",
+      "category": "人才發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQGrMbC"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQQecZ5",
+      "title": "市政署聯同拱北海關合辦“澳門檢驗檢疫與《食品中重金屬污染物最高限量》法規更新宣講會”",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQQecZ5"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQG4mVR",
+      "title": "2026年度粵澳林業及自然護理聯席會議順利舉行",
+      "category": "其他",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQG4mVR"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQQu1m9",
+      "title": "立法會細則性討論及通過《2027年財政年度預算案》法案",
+      "category": "金融財政",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQQu1m9"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQsKXji",
+      "title": "【擴大陣容】橫琴加入中珠澳旅遊區域合作聯盟共拓客源",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQsKXji"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQDd985",
+      "title": "市政署辦外賣配送食安講座 強化食品配送衛生管理",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQDd985"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQznD13",
+      "title": "聖誕市集明天(18日)起一連16日於塔石廣場舉行",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQznD13"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQmH3Qz",
+      "title": "司警局走訪各區茶樓 籲公眾提防“猜猜我是誰”詐騙",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQmH3Qz"
+    },
+    {
+      "guid": "",
+      "title": "跨部門燃料監察小組完成瓶裝石油氣抽檢 強化燃氣安全監察",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQe6rXT"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQJ457f",
+      "title": "【連繫國際】旅遊局赴韓國參與聯合國世界旅遊組織會議活動",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQJ457f"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQa8Zfz",
+      "title": "內地港澳深化海事合作 簽署非公約船舶協同檢查安排",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQa8Zfz"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQGCuQH",
+      "title": "“平行現代：鐵線玉魂——潘玉良藝術展”開幕 展現二十世紀中國現代主義繪畫傳奇色彩",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQGCuQH"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQpkuc4",
+      "title": "合作區執委會副主任李翀一行到訪澳門理工大學促澳琴高等教育高質量發展",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQpkuc4"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQR1Dvt",
+      "title": "澳門中樂團慶回歸音樂會《澳門狂想》 世界首演關廼忠《澳門狂想曲第四號》",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQR1Dvt"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQHX3E9",
+      "title": "中葡藝術年展氹仔龍環葡韻開幕 以當代藝術作品探索中葡文化交匯歷程",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQHX3E9"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQzhnOg",
+      "title": "第十二場“社文茶座‧社文範疇齊齊傾”12月28日舉行 聚焦閱讀推廣 X 大眾運動　歡迎居民參與",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQzhnOg"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQD66na",
+      "title": "文化遺產委員會舉行平常全體會議",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQD66na"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ6QE8K",
+      "title": "“粵澳社保一窗通”實現灣區全覆蓋服務澳門居民超5.8萬人次",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ6QE8K"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQoPhvZ",
+      "title": "《琴澳地圖集》正式付梓 獻禮澳門回歸祖國27周年",
+      "category": "科技創新",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQoPhvZ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQhI97V",
+      "title": "仁伯爵綜合醫院開展經自然腔道機器人微創新技術  治療早期子宮內膜癌",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQhI97V"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQrMVRv",
+      "title": "醫務委員會舉行第七屆第五次全體會議 介紹兩個《十年行動計劃》相關醫療工作及長者社區健康站",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQrMVRv"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQYE9bg",
+      "title": "“忠廉實幹 守護你我”中文徵文、攝影及短視頻比賽結果公佈",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQYE9bg"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQUA99A",
+      "title": "“輕軌東線延長線ES1站至市民公園站盾構隧道設計連建造工程-監察”公開招標",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQUA99A"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQXKpEH",
+      "title": "市政署關注波蘭一地區出現高致病性禽流感",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQXKpEH"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQmzJxv",
+      "title": "珠澳聯合海上巡查執法　強化內港錨地安全治理",
+      "category": "國家安全",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQmzJxv"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ0V3ut",
+      "title": "配合空中走廊建設一併開展地下排水系統及道路重整施工 東北大馬路部分路段19日起至明年分階段有限度通車",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQ0V3ut"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQfgalY",
+      "title": "中國科學院學部科學與技術前沿論壇在澳大舉行",
+      "category": "科技創新",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQfgalY"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQAcUCx",
+      "title": "澳大孵化公司奪中葡創新創業賽冠軍",
+      "category": "科技創新",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQAcUCx"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQViFkX",
+      "title": "「休」遊巴士加開聖誕元旦班次　明年轉常態化營運深化社區旅遊聯動",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQViFkX"
+    }
+  ],
+  "generated_at": "2026-12-18T07:10:58.081263",
+  "model": "deepseek/deepseek-flash"
+}
