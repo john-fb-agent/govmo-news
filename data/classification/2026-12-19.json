@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-19",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LRasx0q",
+      "title": "行政長官岑浩輝明（20）日將赴京述職",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LRasx0q"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LSqLlbB",
+      "title": "享免費西班牙體系專業足球訓練！琴澳青少年足球訓練基地首批球員公開選拔啟動",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LSqLlbB"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LS6west",
+      "title": "避寒中心對外開放",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LS6west"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LSuW2MH",
+      "title": "特區政府公佈2026年度授勳名單",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LSuW2MH"
+    },
+    {
+      "guid": "",
+      "title": "澳門特區堅決反對台灣當局陸委會所謂\"澳門情勢研析\"",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LSc5Umg"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LShD0uX",
+      "title": "勞工局呼籲工友注意通風及保暖",
+      "category": "人才發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LShD0uX"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LS8sRMz",
+      "title": "澳門特區政府向拉共體成員國宣介“澳門機遇” 發揮“一國兩制”制度優勢 深化中拉多領域務實合作",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LS8sRMz"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LSMXftC",
+      "title": "中國人民銀行委任葡語國家人民幣清算行",
+      "category": "金融財政",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LSMXftC"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LS9uhmY",
+      "title": "澳門三項目榮獲“葡語都市聯盟城市獎” 發揮“精準聯繫人”作用",
+      "category": "文化體育",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LS9uhmY"
+    }
+  ],
+  "generated_at": "2026-12-20T07:10:16.014877",
+  "model": "deepseek/deepseek-flash"
+}
