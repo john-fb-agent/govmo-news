@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-20",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LQaircq",
+      "title": "慶祝澳門特別行政區成立27周年",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LQaircq"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LTAYIlQ",
+      "title": "澳大升旗賀澳門特區成立27周年",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LTAYIlQ"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LTY3Suy",
+      "title": "地球物理氣象局官方網站及流動應用程式新增顯示合作區氣象監測數據",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LTY3Suy"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LTuHlVs",
+      "title": "岑浩輝：奮力開創“一國兩制”事業高質量發展的新局面",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LTuHlVs"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LT2lqLS",
+      "title": "岑浩輝與亞運獲獎運動員和世界技能大賽得獎選手交流",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LT2lqLS"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LT9D8ft",
+      "title": "澳門特別行政區維護國家安全委員會秘書處副秘書長賴文威就職",
+      "category": "國家安全",
+      "importance": 1,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LT9D8ft"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LTEHsXB",
+      "title": "社工局呼籲市民留意天氣變化並關顧長者及體弱人士",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LTEHsXB"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LTOqsex",
+      "title": "澳旅大舉行升旗儀式慶特區成立27周年 師生齊聚祝福澳門繁榮",
+      "category": "文化體育",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LTOqsex"
+    }
+  ],
+  "generated_at": "2026-12-21T07:10:21.395404",
+  "model": "deepseek/deepseek-flash"
+}
