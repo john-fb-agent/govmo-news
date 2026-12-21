@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-21",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LULjjzE",
+      "title": "譚偉文：落實中央及特區政府施政部署 全力推進宜居城市建設",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LULjjzE"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUmcNnf",
+      "title": "柯嵐：深入學習指示精神  對標部署全力落實",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUmcNnf"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUxcRDO",
+      "title": "陳子勁：銘記國家主席殷切囑託 \r\n以現代化安全治理護航特區發展",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUxcRDO"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUAD3UM",
+      "title": "吳惠嫻：深入貫徹習主席重要指示精神　紮實推動經濟適度多元發展",
+      "category": "經濟產業",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUAD3UM"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUDWEFS",
+      "title": "黃少澤：勇於創新，務實有為，全面提升依法治理效能",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUDWEFS"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUMIJbD",
+      "title": "宋敏莉：全力支持特區政府依法施政 積極配合公共行政改革",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUMIJbD"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUkrU7u",
+      "title": "衛生局滅蚊通知",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUkrU7u"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LU5WnEC",
+      "title": "張永春：自覺維護行政主導原則  促進行政立法良性互動",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LU5WnEC"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUhBTsl",
+      "title": "深入學習貫徹習主席重要講話指示精神 \r\n全面推動特區實現更好發展",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUhBTsl"
+    }
+  ],
+  "generated_at": "2026-12-22T07:10:16.440473",
+  "model": "deepseek/deepseek-flash"
+}
