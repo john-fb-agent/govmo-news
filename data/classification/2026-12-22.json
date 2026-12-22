@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-22",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUUN6K4",
+      "title": "何浩瀚：落實規劃部署 深化澳琴聯通 助力特區高質量發展",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUUN6K4"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUHh39Q",
+      "title": "梁文昌：盡忠履職，實幹擔當，全力護航推動特區各項事業再上新台階",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUHh39Q"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LULCOKc",
+      "title": "歐陽瑜：恪盡審計職責 護航特區發展更好服務國家",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LULCOKc"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LUUscnb",
+      "title": "歐陽湘：以廉促治落實中央要求",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LUUscnb"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LURHr9O",
+      "title": "唐曉峰：貫徹落實指示精神，推動新時代檢務工作高質量發展",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LURHr9O"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LV91GGS",
+      "title": "岑浩輝勉勵澳門學子珍惜學習機會回澳貢獻所長",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LV91GGS"
+    }
+  ],
+  "generated_at": "2026-12-23T07:10:17.703003",
+  "model": "deepseek/deepseek-flash"
+}
