@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LXkszO2",
+      "title": "方明任橫琴粵澳深度合作區管委會副主任",
+      "category": "政府管治",
+      "importance": 1,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LXkszO2"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LXPQKc3",
+      "title": "衛生局接獲1例流感重症報告",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LXPQKc3"
+    }
+  ],
+  "generated_at": "2026-12-25T07:10:09.808716",
+  "model": "deepseek/deepseek-flash"
+}
