@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LYNO3vw",
+      "title": "勞工局呼籲工友注意通風及保暖",
+      "category": "社會服務",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LYNO3vw"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LYwYoSk",
+      "title": "以高水平安全護航澳門“一國兩制”實踐行穩致遠",
+      "category": "國家安全",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LYwYoSk"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LYcv1BV",
+      "title": "2026年“澳門優秀初中學生航天冬令營”在京圓滿舉行",
+      "category": "教育發展",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LYcv1BV"
+    }
+  ],
+  "generated_at": "2026-12-26T07:10:10.724664",
+  "model": "deepseek/deepseek-flash"
+}
