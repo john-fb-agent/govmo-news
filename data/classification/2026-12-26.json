@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-26",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LZPcBBM",
+      "title": "提升車輛通行效率及安全　望德聖母灣大馬路兩路口28日起分別增掉頭車道及交通燈控",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LZPcBBM"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LZsoZzs",
+      "title": "以良政善治賦能澳門特區高水平安全與高質量發展",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LZsoZzs"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LZXvzdy",
+      "title": "社工局呼籲市民留意天氣變化並關顧長者及體弱人士",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LZXvzdy"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LZSLOQr",
+      "title": "衛生局呼籲居民長假期後復工復課加強防控流感及冬季腸胃炎  外遊返澳須密切留意健康狀況",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LZSLOQr"
+    }
+  ],
+  "generated_at": "2026-12-27T07:10:11.060727",
+  "model": "deepseek/deepseek-flash"
+}
