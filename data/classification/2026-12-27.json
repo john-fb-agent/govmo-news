@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LaHg1Zt",
+      "title": "以經濟適度多元築牢經濟安全根基\r\n以高質量發展保障高水平安全",
+      "category": "國家安全",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LaHg1Zt"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LaQ7pfG",
+      "title": "善用泊車資源提升泊車體驗 明年元旦起調整媽閣交通樞紐停車場“封頂”收費",
+      "category": "交通運輸",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LaQ7pfG"
+    }
+  ],
+  "generated_at": "2026-12-28T07:10:12.412877",
+  "model": "deepseek/deepseek-flash"
+}
