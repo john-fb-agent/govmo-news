@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-01",
+  "news": [
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N26LeLCxQ6",
+      "title": "市政署2027年度“長期占用公地准照”及“露天茶座准照”續期須於1至2月辦理",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N26LeLCxQ6"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AAhEJXu",
+      "title": "宋敏莉：以法治之力護澳門繁榮　以公正之心守萬家安寧",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AAhEJXu"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AA5EhXu",
+      "title": "張永春：夯實法治根基，確保“一國兩制”實踐行穩致遠",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AA5EhXu"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AAeS2ej",
+      "title": "岑浩輝：國家是特區的堅實依託\r\n奮發同行維護澳門長期繁榮穩定",
+      "category": "政府管治",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AAeS2ej"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AA7XZGI",
+      "title": "譚偉文：依託祖國支持 提質建設城市",
+      "category": "交通運輸",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AA7XZGI"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AAfnUPh",
+      "title": "柯嵐：賀詞指引前進方向  實幹建設幸福澳門",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AAfnUPh"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AAYdKcf",
+      "title": "陳子勁：踔厲奮發築牢國安，篤行實幹護航發展",
+      "category": "國家安全",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AAYdKcf"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AAPyHCV",
+      "title": "吳惠嫻：把握國家發展機遇　推動經濟向新向優",
+      "category": "經濟產業",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AAPyHCV"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AArAbGy",
+      "title": "黃少澤：守正創新，堅定自信，推動良政善治取得新成效",
+      "category": "政府管治",
+      "importance": 2,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AArAbGy"
+    },
+    {
+      "guid": "https://www.gcs.gov.mo/detail/zh-hant/N27AAPot6o",
+      "title": "避寒中心對外開放",
+      "category": "社會服務",
+      "importance": 3,
+      "link": "https://www.gcs.gov.mo/detail/zh-hant/N27AAPot6o"
+    }
+  ],
+  "generated_at": "2027-01-02T07:10:23.350784",
+  "model": "deepseek/deepseek-flash"
+}
